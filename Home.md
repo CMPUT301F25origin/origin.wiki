@@ -12,12 +12,14 @@ This Android app uses a **lottery system** to make community event sign-ups fair
 - Sargundeep Singh 
 - Gurmannpreet Singh
 - Karan Brar 
-- Ranbir Singh & Anhad Singh
+- Ranbir Singh 
+- Anhad Singh
 
 ---
 
-## Problem Description
-See [Project Problem Description](Project-Problem-Description) for full details.
+## 📝 Problem Description
+See [Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html) for full details.
+
 
 ---
 
