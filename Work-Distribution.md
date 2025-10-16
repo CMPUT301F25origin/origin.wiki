@@ -6,16 +6,15 @@ This page outlines the **team responsibilities and contributions** for each proj
 
 ## Project Part 2 — Preparation
 
+
 | Task | Description | Responsible Member(s) |
 |------|-------------|-------------------------|
-| **Product Backlog** | Converted all user stories into a structured backlog with story points and risk levels. Identified halfway checkpoint stories. | Amitoj Singh |
-| **UI Mockups & Storyboards** | Designed main screens and navigation flow diagrams. Ensured mockups align with user stories. | Sargundeep Singh |
-| **CRC Cards (Object-Oriented Analysis)** | Identified main classes, responsibilities, and collaborators. Documented using CRC cards. | Ranbir Singh, Anhad Singh |
-| **Sequence Diagrams** | Illustrated important user interactions and system flows through sequence diagrams. | Gurmannpreet |
-| **Wiki Setup & Structure** | Created and organized wiki pages (Home, User Stories, UI Mockups, Timeline, Glossary, Work Distribution, UML, Reuse Statement). | Karan Brar |
-| **Project Timeline / Release Plan** | Outlined expected sprints, milestones, and checkpoints. | Amitoj Singh & Sargundeep Singh |
-| **Glossary** | Defined key domain terms to support clarity across team members. | Karan Brar |
-| **GitHub Usage** | All members contributed regularly through commits and wiki edits. | Entire Team |
+| **Backlogs to GitHub** | Converted all user stories into a structured backlog with story points and risk levels, and added them to GitHub. | Amitoj Singh |
+| **UI / UML Diagrams** | Created initial UI mockups and UML diagrams to visualize app structure and layout. | Sargundeep Singh |
+| **Sequence Diagrams** | Drew sequence diagrams to show important user interactions and system flows. | Gurmannpreet |
+| **Wiki Setup** | Set up the GitHub Wiki and organized all Part 2 pages (Home, User Stories, UI, Timeline, Glossary, Work Distribution, etc.). | Karan Brar |
+| **CRC Cards** | Identified key classes, their responsibilities, and collaborators using CRC card methodology. | Ranbir Singh, Anhad Singh |
+
 
 ---
 
